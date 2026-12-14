@@ -3,8 +3,6 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1220,55:164E63,100:0891B2&amp;height=220&amp;section=header&amp;text=Eric%20Ndagijimana&amp;fontSize=46&amp;fontColor=FFFFFF&amp;fontAlignY=40&amp;desc=Technology%20%7C%20Data%20%7C%20Telecommunications&amp;descAlignY=62&amp;descSize=17" width="100%" alt="Eric Ndagijimana — Technology, Data and Telecommunications"/>
 </p>
 
-<h1 align="center">Eric Ndagijimana</h1>
-
 <p align="center"><b>Computer Science Graduate</b></p>
 
 <p align="center">
@@ -225,7 +223,8 @@
 
 ## 🎓 Education
 
-**Bachelor's Degree in Computer Science**
+- **Bachelor's Degree in Computer Science** — National University of Rwanda *(Graduated 2025)*
+- **Diploma in Mathematics, Physics, and Computer Science** — Ecole Secondaire Kayonza *(2019)*
 
 ### Academic Background & Professional Interests
 - Computer science
