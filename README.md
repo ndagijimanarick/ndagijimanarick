@@ -1,19 +1,8 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:123B60,100:0891B2&height=240&section=header&text=Eric%20Ndagijimana&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Technology%20%7C%20Data%20%7C%20Telecommunications&descAlignY=60&descSize=18" width="100%" alt="Eric Ndagijimana"/>
-</p>
-<h2 align="center">Computer Science Graduate</h2>
-<p align="center">
-  <b>Telecommunications & Network Engineering | Financial Data Analytics | Software Development | IT Infrastructure | Electronic Security Systems</b>
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Education-BSc%20Computer%20Science-123B60?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-0891B2?style=for-the-badge"/>
-</p>
-<p align="center">
-  <a href="mailto:ndagijimanarick32@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-123B60?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
+![Eric Ndagijimana — Technology, Data and Telecommunications](https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,55:164E63,100:0891B2&height=220&section=header&text=Eric%20Ndagijimana&fontSize=46&fontColor=FFFFFF&fontAlignY=40&desc=Technology%20%7C%20Data%20%7C%20Telecommunications&descAlignY=62&descSize=17)
+Eric Ndagijimana
+Computer Science Graduate
+Telecommunications & Network Engineering · Financial Data Analytics Software Development · IT Infrastructure · Electronic Security Systems
+![BSc Computer Science](https://img.shields.io/badge/Education-BSc%20Computer%20Science-164E63?style=flat-square&labelColor=0B1220) ![Open to opportunities](https://img.shields.io/badge/Status-Open%20to%20Opportunities-0891B2?style=flat-square&labelColor=0B1220) ![Email Eric](https://img.shields.io/badge/Email-Contact%20Me-164E63?style=flat-square&logo=gmail&logoColor=white&labelColor=0B1220)
 ---
 👨‍💻 About Me
 I am Eric Ndagijimana, a Computer Science graduate with experience in telecommunications, network engineering, financial data analytics, software development, IT infrastructure, and electronic security systems.
@@ -25,133 +14,149 @@ I also have practical experience in CCTV, firefighting systems, boom barriers, f
 Computer Bytes — MTN Subcontractor
 Telecommunications & Network Engineering
 Network troubleshooting and fault diagnosis
-Router configuration and connectivity troubleshooting
-Wireless radio configuration using Cambium Networks and RADWIN JET
-Wireless broadband network and telecommunications infrastructure support
-<p align="center">
-  <img src="https://img.shields.io/badge/Computer_Bytes-123B60?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/MTN-Telecommunications-FFCB05?style=for-the-badge&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Cambium-Networks-123B60?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/RADWIN-JET-0891B2?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Router-Configuration-123B60?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Network-Troubleshooting-0891B2?style=for-the-badge"/>
-</p>
+Router configuration
+Network connectivity troubleshooting
+Wireless radio configuration:
+Cambium Networks
+RADWIN JET
+Wireless broadband network support
+Telecommunications infrastructure support
+![Computer Bytes](https://img.shields.io/badge/Computer_Bytes-164E63?style=flat-square&labelColor=0B1220) ![MTN · Telecommunications](https://img.shields.io/badge/MTN-Telecommunications-FFCB05?style=flat-square&labelColor=0B1220&logoColor=black) ![Cambium · Networks](https://img.shields.io/badge/Cambium-Networks-164E63?style=flat-square&labelColor=0B1220) ![RADWIN · JET](https://img.shields.io/badge/RADWIN-JET-0891B2?style=flat-square&labelColor=0B1220)
 ---
 📊 Financial Data Collection & Analysis
-<p align="center">
-  <img src="https://img.shields.io/badge/S%26P-Capital%20IQ-123B60?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Orbis-Financial%20Database-123B60?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/LSEG-Refinitiv-0891B2?style=for-the-badge"/>
-</p>
+![S&P · Capital IQ](https://img.shields.io/badge/S%26P-Capital%20IQ-164E63?style=flat-square&labelColor=0B1220) ![Orbis · Financial Database](https://img.shields.io/badge/Orbis-Financial%20Database-164E63?style=flat-square&labelColor=0B1220) ![LSEG · Refinitiv](https://img.shields.io/badge/LSEG-Refinitiv-0891B2?style=flat-square&labelColor=0B1220)
+Financial Data Platforms
 Platform	Application
 S&P Capital IQ	Corporate financial data and company information
 Orbis	Company financial statements and ownership data
 LSEG (Refinitiv)	Financial market and corporate financial data
 Python	Data extraction, cleaning, merging, processing, and analysis
 Microsoft Excel	Data organization and reporting
-Data processing skills: Data cleaning and preprocessing, handling missing values and duplicates, research data management, and data collection and processing automation.
-Workflow: Data collection → Cleaning → Processing → Analysis → Research reporting
+Data Processing Skills
+Data collection and extraction
+Data cleaning and preprocessing
+Handling missing values and duplicates
+Research data management
+Data collection and processing automation
+Financial Data Workflow
+01 · Collection	02 · Cleaning	03 · Processing	04 · Analysis	05 · Reporting
+Data collection	Data cleaning	Data processing	Data analysis	Research reporting
 ---
 🌐 Telecommunications, IT Support & Networking
-Network troubleshooting, router configuration, and wireless communication
-Cambium Networks, RADWIN JET, and Cisco networking
-IT help desk and hardware and software troubleshooting
-Windows, Linux, Active Directory, and virtualization
+Telecommunications & Networking
+Network troubleshooting
+Router configuration
+Wireless communication
+Cambium Networks radio configuration
+RADWIN JET radio configuration
+Cisco networking
+IT Support & Infrastructure
+IT help desk support
+Computer hardware troubleshooting
+Software troubleshooting
+Windows and Linux
+Active Directory
+Virtualization
 ---
 🛡️ Electronic Security & Safety Systems
-System	Technical Skills
-CCTV & Hikvision	Camera installation, configuration, maintenance, and troubleshooting
-Firefighting Systems	Fire protection system installation and safety system support
-Fire Alarm Systems	Installation
-Boom Barriers	Installation, vehicle access control, and parking entrance security
-Full-Height Turnstiles	Installation and controlled pedestrian access
-Access Control Systems	Installation and configuration of electronic access control systems
-<p align="center">
-  <img src="https://img.shields.io/badge/CCTV-Surveillance-123B60?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Hikvision-Cameras-0891B2?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Fire-Protection-123B60?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Boom-Barriers-0891B2?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Full_Height-Turnstiles-123B60?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Access-Control-0891B2?style=for-the-badge"/>
-</p>
+📹 CCTV & Hikvision
+Camera installation and configuration
+Maintenance and troubleshooting
+🔥 Firefighting & Fire Alarm Systems
+Fire protection system installation
+Fire safety system support
+Fire alarm system installation
+🚧 Boom Barriers
+Boom barrier installation
+Vehicle access control
+Parking entrance security
+🚪 Full-Height Turnstiles
+Full-height turnstile installation
+Controlled pedestrian access
+🔐 Access Control Systems
+Electronic access control system installation
+Access control system configuration
+![CCTV · Surveillance](https://img.shields.io/badge/CCTV-Surveillance-164E63?style=flat-square&labelColor=0B1220) ![Fire · Protection](https://img.shields.io/badge/Fire-Protection-164E63?style=flat-square&labelColor=0B1220) ![Boom · Barriers](https://img.shields.io/badge/Boom-Barriers-0891B2?style=flat-square&labelColor=0B1220) ![Full Height · Turnstiles](https://img.shields.io/badge/Full_Height-Turnstiles-164E63?style=flat-square&labelColor=0B1220) ![Access · Control](https://img.shields.io/badge/Access-Control-0891B2?style=flat-square&labelColor=0B1220)
 ---
 🛠️ Technical Skills & Technology Stack
 Programming Languages
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="48" title="Python"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="48" title="JavaScript"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="48" title="Java"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="48" title="C++"/>
-</p>
+![Python](https://img.shields.io/badge/Python-164E63?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-164E63?style=flat-square&logo=javascript&logoColor=white) ![Java](https://img.shields.io/badge/Java-164E63?style=flat-square&logo=openjdk&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-164E63?style=flat-square&logo=cplusplus&logoColor=white)
+Python · JavaScript · Java · C++
 Data Analytics & Scientific Computing
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="48" title="Pandas"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" width="48" title="NumPy"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" width="48" title="Matplotlib"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" width="48" title="Jupyter"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" width="48" title="TensorFlow"/>
-</p>
+![Pandas](https://img.shields.io/badge/Pandas-164E63?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-164E63?style=flat-square&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-164E63?style=flat-square&logo=matplotlib&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-164E63?style=flat-square&logo=jupyter&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-164E63?style=flat-square&logo=tensorflow&logoColor=white)
+Pandas · NumPy · Matplotlib · Jupyter · TensorFlow
 Tools: Microsoft Excel
 Web & Software Development
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="48" title="HTML5"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="48" title="CSS3"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-plain.svg" width="48" title="Django"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="48" title="Node.js"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="48" title="React"/>
-</p>
+![HTML5](https://img.shields.io/badge/HTML5-164E63?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-164E63?style=flat-square&logo=css&logoColor=white) ![Django](https://img.shields.io/badge/Django-164E63?style=flat-square&logo=django&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-164E63?style=flat-square&logo=nodedotjs&logoColor=white) ![React](https://img.shields.io/badge/React-164E63?style=flat-square&logo=react&logoColor=white)
+HTML5 · CSS3 · Django · Node.js · React
 Database Management
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="48" title="MySQL"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="48" title="PostgreSQL"/>
-</p>
+![MySQL](https://img.shields.io/badge/MySQL-164E63?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-164E63?style=flat-square&logo=postgresql&logoColor=white)
 Database technologies: MySQL, PostgreSQL, SQLite, and SQL
 Operating Systems, Cloud & DevOps
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="48" title="Linux"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/windows11/windows11-original.svg" width="48" title="Windows"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="55" title="Docker"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original.svg" width="48" title="Kubernetes"/>
-</p>
+![Linux](https://img.shields.io/badge/Linux-164E63?style=flat-square&logo=linux&logoColor=white) ![Windows](https://img.shields.io/badge/Windows-164E63?style=flat-square&logo=windows&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-164E63?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-164E63?style=flat-square&logo=kubernetes&logoColor=white)
+Linux · Windows · Docker · Kubernetes
 Development Tools & Version Control
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="48" title="Git"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="48" title="GitHub"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="48" title="Visual Studio Code"/>
-</p>
+![Git](https://img.shields.io/badge/Git-164E63?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-164E63?style=flat-square&logo=github&logoColor=white) ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-164E63?style=flat-square&logo=visualstudiocode&logoColor=white)
+Git · GitHub · Visual Studio Code
 ---
 🎓 Education
 Bachelor's Degree in Computer Science
-Academic background and professional interests include computer science, information technology, computer architecture, networking, database management, programming, data analytics, artificial intelligence, machine learning, robotics, and electronic systems.
+Academic background and professional interests:
+Computer science
+Information technology
+Computer architecture
+Networking
+Database management
+Programming
+Data analytics
+Artificial intelligence
+Machine learning
+Robotics
+Electronic systems
 ---
 📚 Continuous Professional Development
-Advanced telecommunications, wireless broadband, and Cisco networking
-Advanced Python, financial data analytics, and data engineering
-Artificial intelligence and machine learning
-Django and C++ development
-Cloud computing, DevOps, and electronic security technologies
+Advanced telecommunications
+Wireless broadband
+Cisco networking
+Advanced Python
+Financial data analytics
+Data engineering
+Artificial intelligence
+Machine learning
+Django development
+C++ development
+Cloud computing
+DevOps
+Electronic security technologies
 ---
 💼 Open to Professional Opportunities
-Area	Opportunities
-Telecommunications & IT	Network engineering, telecommunications systems, wireless network installation, IT support, and help desk
-Data & Research	Financial data analysis, research data assistance, junior data engineering, Python data analysis, and data collection
-Software & Technology	Python, C++, software development, database systems, and virtualization
-Security & Safety	CCTV, fire alarm, and access control system installation
+Telecommunications & IT
+Network engineering
+Telecommunications systems
+Wireless network installation
+IT support
+Help desk
+Data & Research
+Financial data analysis
+Research data assistance
+Junior data engineering
+Python data analysis
+Data collection
+Software & Technology
+Python
+C++
+Software development
+Database systems
+Virtualization
+Security & Safety
+CCTV installation
+Fire alarm system installation
+Access control system installation
 ---
 🤝 Let's Connect
 I am open to employment, research collaborations, internships, and professional opportunities.
-<p align="center">
-  <a href="mailto:ndagijimanarick32@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
+![Gmail · Contact Me](https://img.shields.io/badge/Gmail-Contact_Me-164E63?style=flat-square&labelColor=0B1220&logo=gmail&logoColor=white)
 ---
-<p align="center">
-  <i>Connecting telecommunications, financial data, software, and engineering technologies to create practical and innovative solutions.</i>
-</p>
-<p align="center">
-  <b>Thank you for visiting my GitHub profile!</b>
-</p>
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:123B60,100:0891B2&height=130&section=footer" width="100%" alt="Footer"/>
-</p>
+Connecting telecommunications, financial data, software, and engineering technologies to create practical and innovative solutions.
+Thank you for visiting my GitHub profile!
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,55:164E63,100:0891B2&height=105&section=footer)
