@@ -22,6 +22,7 @@
   <a href="#networking">Networking</a> ·
   <a href="#security">Security</a> ·
   <a href="#tech-stack">Tech Stack</a> ·
+  <a href="#certifications">Certifications</a> ·
   <a href="#contact">Contact</a>
 </p>
 
@@ -238,6 +239,22 @@
 - Machine learning
 - Robotics
 - Electronic systems
+
+---
+
+<a name="certifications"></a>
+
+## 🏅 Certifications
+
+- **Forward Edge Cybersecurity Bootcamp 5.0** — *Forward Edge Consulting Limited* (`Certificate of Participation`)
+- **Networking Basics** — *Cisco Networking Academy* (`Certificate of Course Completion`)
+- **Introduction to Data Science** — *Cisco Networking Academy* (`Certificate of Course Completion`)
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Forward%20Edge-Cybersecurity%20Bootcamp%205.0-164E63?style=flat-square&amp;labelColor=0B1220" alt="Forward Edge · Cybersecurity Bootcamp 5.0"/>
+  <img src="https://img.shields.io/badge/Cisco%20Academy-Networking%20Basics-0891B2?style=flat-square&amp;labelColor=0B1220" alt="Cisco Academy · Networking Basics"/>
+  <img src="https://img.shields.io/badge/Cisco%20Academy-Introduction%20to%20Data%20Science-164E63?style=flat-square&amp;labelColor=0B1220" alt="Cisco Academy · Introduction to Data Science"/>
+</p>
 
 ---
 
